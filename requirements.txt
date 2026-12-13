@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+flask>=2.3
+requests>=2.31
+markdown>=3.5

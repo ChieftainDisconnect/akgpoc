@@ -1,0 +1,37 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+myenv/
+.venv/
+*.egg-info/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+.claude/
+
+# Database & logs
+*.db
+*.log
+
+# Archives
+*.zip
+
+# Third-party reference repo (not part of this project)
+crypto-arbitrage-bot-automated-trading-main/
+
+# Output
+stdout.txt
+stderr.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
